@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryImages.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\composables\\useStoryImages.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\router\\index.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\router\\index.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\StoryEditorView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\views\\StoryEditorView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryCheckout.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\composables\\useStoryCheckout.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryAccess.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\composables\\useStoryAccess.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\types\\story.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\types\\story.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryMapSidebar.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\components\\story\\StoryMapSidebar.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryQuestionCard.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\components\\story\\StoryQuestionCard.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryExport.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\composables\\useStoryExport.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\premium\\PremiumComparisonSlider.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\components\\premium\\PremiumComparisonSlider.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\usePremium.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\composables\\usePremium.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryUpgradePanel.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\components\\story\\StoryUpgradePanel.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\PdfCustomizerModal.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\components\\story\\PdfCustomizerModal.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\PremiumPreviewModal.vue||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\components\\story\\PremiumPreviewModal.vue||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\usePremiumPreview.ts||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\composables\\usePremiumPreview.ts||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\utils\\pdfDesign.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\utils\\pdfDesign.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\HomeView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\views\\HomeView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\DashboardView.vue||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\views\\DashboardView.vue||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\server\\server.js||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\server\\server.js||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\router\\NewFile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\router\\NewFile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\App.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\App.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\LoginView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\views\\LoginView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\RegisterView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\views\\RegisterView.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\lib\\supabase.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\lib\\supabase.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\main.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\main.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\src\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\vite.config.ts||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tell-me-your-story\\vite.config.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "useStoryImages.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryImages.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\composables\\useStoryImages.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryImages.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\composables\\useStoryImages.ts",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAsBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T22:58:08.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "useStoryCheckout.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryCheckout.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\composables\\useStoryCheckout.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryCheckout.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\composables\\useStoryCheckout.ts",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T22:50:34.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "useStoryAccess.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryAccess.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\composables\\useStoryAccess.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryAccess.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\composables\\useStoryAccess.ts",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwFMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T22:29:08.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StoryMapSidebar.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryMapSidebar.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\components\\story\\StoryMapSidebar.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryMapSidebar.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\components\\story\\StoryMapSidebar.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-05T22:21:20.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StoryQuestionCard.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryQuestionCard.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\components\\story\\StoryQuestionCard.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryQuestionCard.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\components\\story\\StoryQuestionCard.vue",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAwwNkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-05T22:20:49.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "useStoryExport.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryExport.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\composables\\useStoryExport.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\useStoryExport.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\composables\\useStoryExport.ts",
+              "ViewState": "AgIAAOECAAAAAAAAAAAwwPcCAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T21:41:17.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "story.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\types\\story.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\types\\story.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\types\\story.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\types\\story.ts",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T21:39:10.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StoryEditorView.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\StoryEditorView.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\views\\StoryEditorView.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\StoryEditorView.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\views\\StoryEditorView.vue",
+              "ViewState": "AgIAAEUDAAAAAAAAAAAwwGEDAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-01T07:18:20.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\router\\index.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\router\\index.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\router\\index.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\router\\index.ts",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-01T00:28:09.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PremiumComparisonSlider.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\premium\\PremiumComparisonSlider.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\components\\premium\\PremiumComparisonSlider.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\premium\\PremiumComparisonSlider.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\components\\premium\\PremiumComparisonSlider.vue",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwDMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-05T22:02:15.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "usePremium.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\usePremium.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\composables\\usePremium.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\usePremium.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\composables\\usePremium.ts",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T22:01:51.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StoryUpgradePanel.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryUpgradePanel.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\components\\story\\StoryUpgradePanel.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\StoryUpgradePanel.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\components\\story\\StoryUpgradePanel.vue",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAwwI0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-05T21:40:56.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PdfCustomizerModal.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\PdfCustomizerModal.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\components\\story\\PdfCustomizerModal.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\PdfCustomizerModal.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\components\\story\\PdfCustomizerModal.vue",
+              "ViewState": "AgIAAE0BAAAAAAAAAAAwwIEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-05T21:40:46.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PremiumPreviewModal.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\PremiumPreviewModal.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\components\\story\\PremiumPreviewModal.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\components\\story\\PremiumPreviewModal.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\components\\story\\PremiumPreviewModal.vue",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAwwBIBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-05T21:40:21.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "usePremiumPreview.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\usePremiumPreview.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\composables\\usePremiumPreview.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\composables\\usePremiumPreview.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\composables\\usePremiumPreview.ts",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T21:39:36.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "pdfDesign.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\utils\\pdfDesign.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\utils\\pdfDesign.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\utils\\pdfDesign.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\utils\\pdfDesign.ts",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAwwPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-05T21:39:25.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "server.js",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\server\\server.js",
+              "RelativeDocumentMoniker": "tell-me-your-story\\server\\server.js",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\server\\server.js",
+              "RelativeToolTip": "tell-me-your-story\\server\\server.js",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAwwG8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-01T09:15:08.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NewFile",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\router\\NewFile",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\router\\NewFile",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\router\\NewFile",
+              "RelativeToolTip": "tell-me-your-story\\src\\router\\NewFile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-01T09:11:05.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DashboardView.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\DashboardView.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\views\\DashboardView.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\DashboardView.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\views\\DashboardView.vue",
+              "ViewState": "AgIAAHgBAAAAAAAAAAAwwKwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-01T00:56:54.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "supabase.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\lib\\supabase.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\lib\\supabase.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\lib\\supabase.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\lib\\supabase.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-01T00:50:47.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\.env",
+              "RelativeDocumentMoniker": "tell-me-your-story\\.env",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\.env",
+              "RelativeToolTip": "tell-me-your-story\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJsSURBVDhPjZLNb4xRFMZ/5953TKefWkVUhaTVVCQqhLJDWEgkROwsJU1IaskC8RH/gJW1vaWtINFIlEhqgSI\u002Bog2qjbbGzLzvvedYvB0ZX4lnd26e\u002B9zfc3OEJV0cez54b6pyqxLpQ2P9\u002BA\u002B5wjKs9v16sXf49L09ZO7a5GTx/Nirs/ji/eZlSZ/GiBoENdTyS0Y\u002BRzM0BMwnx9O5112IiJubLawBuYLICo0RM1jelDDY1cyKpgQ1o\u002Bgdg13N9LQUMTNQkzhxd2v/6GjRAYhQM1UAUlX29C7nxsFNjAz1UM6UXWva83lLD2lU0NhmX2dudtSKve6XgksSAS/Clu5WSolj2\u002Bo2vAhOGjzgAf4a4ESYrwVKSY7e19HEYhpx0pCQf80/AoC5auDtQpXD/d2owfvFKr4RocH7h7wIXuDRp0WObVzFu4UqtaAU/ifAifDhW42HHxd5MD3P2PQ8dz985cnnbzz9Uv69BnLxwZsNajohIm0PpxeYrUSQfAecQFTDi\u002BSFAS8OYoo9vlOOldmhOoFz3kMMEFJcDPiYISEj0YDEDBczvAaIae6rE5y7P9nnvb/9amKi882Ll\u002B1RFTOjkHicCFlUEp\u002B/k2YBqVeoVcsxZkMuSZhR7MCL8fFnWq1A9TtaKTOyf5ijOzdzYt8ODm0d4MyRvbQQsWoZahWwvJS7vGtg4eru/pc\u002BKThEUGBlZwcD63roam\u002Bj1FSktbnEulXdDK5fS4iWb1q9AgBmsuPUpXHn/HaNgfaWEp2tLTgnRDUS50hDQNWY\u002BjKH8x7UylHD0M\u002Bo4ZMXRpDkupk6M0OXEBslgHMuJ1gK\u002BAGN2yIYQ90EwwAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-04-01T00:49:33.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\App.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\App.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\App.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\App.vue",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-01T00:29:58.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RegisterView.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\RegisterView.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\views\\RegisterView.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\RegisterView.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\views\\RegisterView.vue",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwCgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-01T00:29:16.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginView.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\LoginView.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\views\\LoginView.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\LoginView.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\views\\LoginView.vue",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-01T00:29:04.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeView.vue",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\HomeView.vue",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\views\\HomeView.vue",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\views\\HomeView.vue",
+              "RelativeToolTip": "tell-me-your-story\\src\\views\\HomeView.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-04-01T00:28:48.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\style.css",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\style.css",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\style.css",
+              "RelativeToolTip": "tell-me-your-story\\src\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-01T00:34:23.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "vite.config.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\vite.config.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\vite.config.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\vite.config.ts",
+              "RelativeToolTip": "tell-me-your-story\\vite.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-01T00:34:05.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "main.ts",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\main.ts",
+              "RelativeDocumentMoniker": "tell-me-your-story\\src\\main.ts",
+              "ToolTip": "C:\\Users\\PC\\Documents\\Tellmeyourstory\\tell-me-your-story\\src\\main.ts",
+              "RelativeToolTip": "tell-me-your-story\\src\\main.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-01T00:26:16.276Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
